@@ -1,6 +1,0 @@
-__pycache__/
-*.pyc
-backend/uploads/
-roadmap_generator.db
-.env
-.venv/
