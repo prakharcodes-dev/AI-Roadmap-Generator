@@ -1,7 +1,0 @@
-{
-  "name": "ai-roadmap-generator",
-  "private": true,
-  "scripts": {
-    "dev": "npm --prefix frontend run dev --"
-  }
-}
